@@ -1,0 +1,30 @@
+img.card{
+    height: 25rex;
+    width: 50rex;
+}
+h4{
+    background-color:red;
+    color: white;
+    font-size:larger;
+    text-align: center;
+}
+body{
+    background-color: pink;
+}
+h1{
+    color:blueviolet;
+}
+div.tab{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+table#time, tr,td{
+    border: 2px solid black;
+    width: 800px;
+    height: 80px;
+    background-color: #fff;
+    text-align: center;
+}
